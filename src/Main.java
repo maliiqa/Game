@@ -18,6 +18,7 @@ public class Main
         two.getLevel(2).setPoints(100);
         two.getLevel(3).setPoints(500);
         System.out.println(two.getScore());
+        Game five = new Game();
+        System.out.println(five.playManyTimes(4));
     }
-
 }
